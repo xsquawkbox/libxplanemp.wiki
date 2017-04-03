@@ -1,9 +1,10 @@
 # libxplanemp: X-Plane Multiplayer Rendering/Integration Library
 
 libxplanemp provides common infrastructure for multiplayer clients to:
+
 * Render aircraft using CSL Models
 * Send TCAS responses to player aircraft
-* perform last resort correlation of aircraft to a near match when a perfect match isn't available.
+* correlation of aircraft code/airline/livery sets to an available CSL model
 
 without requiring the use of the X-Plane AI aircraft system
 
