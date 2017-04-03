@@ -1,9 +1,9 @@
 **NB:**  The documentation here is taken verbatim from the old CSL Developer's guide and may be incorrect in spots.  I've attempted to update it where possible, but there will most likely be errors.  My commentary will be annotated in blockquotes.  Strikeouts will be used where either information is believed no longer relevant, but hasn't been confirmed, or the information was important in how things happened, but is definitely no longer relevant. - CC.  
 
 # Developing Model-Sets for XSquawkBox
-Copyright &copy; 2005 Ben Supnik, Chris Serio.  All rights reserved.
-Copyright &copy; 2017 Chris Collins.
 > As the primary developer/maintainer for XSB, I'm publishing this document openly as it has greater relevance to the open sourced libxplanemp than it does to XSB. - CC.
+
+> Original document was Copyright &copy; 2005 Ben Supnik, Chris Serio.
 
 ## Revision History:
 | Date       | Changes |
