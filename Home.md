@@ -12,6 +12,6 @@ without requiring the use of the X-Plane AI aircraft system
 There are three supported model formats and rendering paths in XSB 
 * [[OBJ8 CSL]] - The New OBJ8 based CSL system
 * [[LegacyCSL]] - the old (hacked OBJ7) format which is only supported for backwards compatibility reasons
-* "Austins Planes" - a legacy method which involves using the AI system to render aircraft.  Not recommended for use.
+* ACFs - a legacy method which involves using the AI system to render aircraft.  Not recommended for use.  Documented in [[LegacyCSL]] for now.
 
-If you want to create new models for model matching/rendering, please do not use LegacyCSL.
+If you want to create new models for model matching/rendering, please do not use the OBJ format in [[LegacyCSL]], but instead use the OBJ8 format as described in [[OBJ8 CSL]]
