@@ -7,7 +7,11 @@ libxplanemp provides common infrastructure for multiplayer clients to:
 
 without requiring the use of the X-Plane AI aircraft system
 
-## Useful Information
+## Creating Models
 
-* [[CreatingModels]] : Information on how to produce models for rendering
-* [[ModelMatching]] : Information on how model matching works and how to help xplanemp guess types.
+There are three supported model formats and rendering paths in XSB 
+* [[OBJ8 CSL]] - The New OBJ8 based CSL system
+* [[LegacyCSL]] - the old (hacked OBJ7) format which is only supported for backwards compatibility reasons
+* "Austins Planes" - a legacy method which involves using the AI system to render aircraft.  Not recommended for use.
+
+If you want to create new models for model matching/rendering, please do not use LegacyCSL.
