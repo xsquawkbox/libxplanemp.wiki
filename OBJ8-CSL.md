@@ -7,6 +7,7 @@ In order to declare models to use this format, new commands in the `xsb_aircraft
 Animations for OBJ8 CSLs are controlled via dataref.  It is up to the pilot client as to how these should be computed, but the expected ranges and behaviours are documented below.
 
 The datarefs are as follows:
+
 | Dataref | Description |
 | ------- | ----------- |
 | `libxplanemp/controls/gear_ratio` | Landing Gear position.  0.0 is fully retracted, 1.0 is fully extended |
