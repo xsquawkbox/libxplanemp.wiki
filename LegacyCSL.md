@@ -2,6 +2,8 @@
 
 # Developing Model-Sets for XSquawkBox
 Copyright &copy; 2005 Ben Supnik, Chris Serio.  All rights reserved.
+Copyright &copy; 2017 Chris Collins.
+> As the primary developer/maintainer for XSB, I'm publishing this document openly as it has greater relevance to the open sourced libxplanemp than it does to XSB. - CC.
 
 ## Revision History:
 | Date       | Changes |
