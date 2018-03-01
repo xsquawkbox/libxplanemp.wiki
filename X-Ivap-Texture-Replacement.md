@@ -2,7 +2,7 @@
 
 It's a hack that was added into the X-Ivap branch of libxplanemp and then merged into the swift and xfs branches.
 
-It modifies the OBJ8 command to accept a replacement Albedo (NORMAL) and Emissive (LIT) texture map on the end of the line.
+It modifies the OBJ8 command to accept a replacement Albedo and Emissive (Lit) texture map on the end of the line.
 
 ## Why isn't this accepted in mainline?
 
