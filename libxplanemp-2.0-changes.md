@@ -27,3 +27,5 @@ There's a good chance this won't survive the XP11 cycle unless we get a solution
 # No callbacks
 
 libxplanemp 2.0 doesn't use callbacks to get aircraft data - instead, it provides a bulk forward update mechanism - your client code should push new state into libxplanemp once a frame if it's animating/interpolating, or as able otherwise.  You can drive this through an XPLMProcessing hook.
+
+libxplanemp 2.0 also doesn't use callbacks for configuration state - the old IntPref/FloatPref callbacks are gone - instead, there's a `gConfiguration_t` struct which contains all of the client adjustable parameters for libxplanemp.  This was done to remove a overhead where config parameters were being polled regularly, but also to ensure that references to configured parameters are subject to type/name checks.
