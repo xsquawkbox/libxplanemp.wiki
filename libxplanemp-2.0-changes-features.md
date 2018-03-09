@@ -9,7 +9,7 @@ Basically, I don't want the specifics of other clients slipping into libxplanemp
 Per plane clamping is required as hard clamping may not be required at all times, and it may well be preferable to be able to switch it off per plane if an alternate (cheaper) clamping strategy is available to the client.
 
 # Rendering Changes
-
+* ACF CSLs are gone.
 * Obj8 CSLs are losing the GLASS subobject as they cannot be supported using XPLMInstance in the same way.
 * Obj8 CSLs are losing LOWLOD subobjects as they're not used for anything
 * LegacyCSL will be left in the codebase for now, but will soon need a #define to be included - I won't be supporting it any longer or accepting patches for it.
