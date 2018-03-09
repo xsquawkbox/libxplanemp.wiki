@@ -1,7 +1,7 @@
 This is a list of changes to be expected in libxplanemp 2.0:
 
 # Y Clamping is Simplified
-  * A CSL can have no offset, a CSL definition defined offset, or an externally defined offset.
+  * A CSL can have no offset, a CSL definition defined offset (via VERT_OFFSET), or an externally defined offset.
   * Clamping is enabled or disabled per Plane.
 
 Basically, I don't want the specifics of other clients slipping into libxplanemp - if you want to maintain your own external database of vertical offsets and blend that data in, do it in your client and use the externally defined offset adjustment to set it.
