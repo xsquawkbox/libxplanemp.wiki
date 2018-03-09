@@ -1,7 +1,7 @@
 This is a list of changes to be expected in libxplanemp 2.0:
 
 # Y Clamping is Simplified
-  * A CSL can have no offset, a CSL definition defined offset (via VERT_OFFSET), or an externally defined offset.
+  * A CSL can have no offset, a CSL definition defined offset (via `VERT_OFFSET`), or an externally defined offset.
   * Clamping is enabled or disabled per Plane.
 
 Basically, I don't want the specifics of other clients slipping into libxplanemp - if you want to maintain your own external database of vertical offsets and blend that data in, do it in your client and use the externally defined offset adjustment to set it.
@@ -10,8 +10,8 @@ Per plane clamping is required as hard clamping may not be required at all times
 
 # Rendering Changes
 * ACF CSLs are gone.
-* Obj8 CSLs are losing the GLASS subobject as they cannot be supported using XPLMInstance in the same way.
-* Obj8 CSLs are losing LOWLOD subobjects as they're not used for anything
+* Obj8 CSLs are losing the `GLASS` subobject as they cannot be supported using XPLMInstance in the same way.
+* Obj8 CSLs are losing `LOWLOD` subobjects as they're not used for anything
 * LegacyCSL will be left in the codebase for now, but will soon need a #define to be included - I won't be supporting it any longer or accepting patches for it.
 
 Mostly the consequence of the upcoming demise of OpenGL rendering in the 3D passes.
