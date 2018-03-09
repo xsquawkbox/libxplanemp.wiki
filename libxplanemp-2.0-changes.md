@@ -23,3 +23,7 @@ Right now, because it's not possible to translate the aircraft positions during 
 As a result, label rendering has to happen in the deprecated Aircraft rendering phase.
 
 There's a good chance this won't survive the XP11 cycle unless we get a solution from Laminar on this one - I simply haven't found a way to work out which display the Render call is occurring against so I can correlate it to the Global Bounds data.
+
+# No callbacks
+
+libxplanemp 2.0 doesn't use callbacks to get aircraft data - instead, it provides a bulk forward update mechanism - your client code should push new state into libxplanemp once a frame if it's animating/interpolating, or as able otherwise.  You can drive this through an XPLMProcessing hook.
