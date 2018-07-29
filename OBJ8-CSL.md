@@ -53,11 +53,13 @@ OBJ8 <part> <animated> <obj8 path>
 
 | `<part>` value | Purpose  |
 | -------------- | -------- |
-| `SOLID`        | For objects that contain the opaque parts of the aircraft. |
-| `GLASS`        | For objects taht contain the transparent parts of the aircraft. |
-| `LIGHTS`       | For objects taht contain the lights of the aircraft. |
-| `LOW_LOD`      | For low-poly objects to use when rendering at large distances.
+| `SOLID`        | For objects that contain the whole aircraft, lights and all |
+| ~`GLASS`~      | ~For objects that contain the transparent parts of the aircraft.~ |
+| `LIGHTS`       | For the lights-only model of the aircraft. |
+| ~`LOW_LOD`~    | ~For low-poly objects to use when rendering at large distances.~ |
 
-`<animated>` can be one of `YES` or `NO`.  This indicates if the specified object file has animations that will need to be processed.
+**Note:** `GLASS` and `LOW_LOD` have been deprecated recently and may not be supported in future releases of `libxplanemp`
+
+`<animated>` can be one of `YES` or `NO`.  This indicates if the specified object file has animations that will need to be processed.  Currently this does nothing, so you probably want to use `YES` to avoid surprises should this feature be fixed.
 
 `<obj8 path>` is a package and path as per the [OBJECT](LegacyCSL#object) command.
