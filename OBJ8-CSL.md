@@ -1,5 +1,7 @@
 The new "OBJ8" CSL format is built on top of the [[LegacyCSL]] format, but using the standard X-Plane OBJ8 format.
 
+Please note that your OBJ8 CSLs should ship both PNG and DDS textures when possible.  Please see https://developer.x-plane.com/2012/01/dds-revisited-in-x-plane-10/ for the rationale behind this.
+
 In order to declare models to use this format, new commands in the `xsb_aircraft.txt` files are necessary:
 
 ## Animations
